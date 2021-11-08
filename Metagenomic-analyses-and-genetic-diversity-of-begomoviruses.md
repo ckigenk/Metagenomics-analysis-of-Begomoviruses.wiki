@@ -3,6 +3,6 @@ As part of the bioinformatics internship, we undertook this mini-project to repr
 # Members
 1. Nelly Wambui
 2. Collins Kigen
-# Supervisor
+# Supervisors
 1. Dr. Caleb Kibet
 2. Ruth Nanjala
