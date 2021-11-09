@@ -10,3 +10,23 @@ prefetch $file
 done
 ```
 
+### Output
+```
+└── public
+    └── sra
+        ├── SRR12245789.sra  
+        ├── SRR12245790.sra
+        ├── SRR12245791.sra
+        ├── SRR12245792.sra
+        ├── SRR12245793.sra
+        ├── SRR12245794.sra
+        ├── SRR12245795.sra
+        ├── SRR12245796.sra
+        ├── SRR12245797.sra
+        ├── SRR12245798.sra
+        ├── SRR12245799.sra
+        └── SRX6727228.sra.cache
+```
+
+
+
